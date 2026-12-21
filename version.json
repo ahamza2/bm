@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "notes": "Zinc Emerald theme, WhatsApp-style voice popup, animated updater + notifications",
-  "tag": "v1.0.1",
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "notes": "New UI system (Aurora hero, BoardingPass, FloatingDock, ParameterPage), BusAvatarView, manual seat watch",
+  "tag": "v1.0.2",
   "asset": "BusMartil.apk"
 }
