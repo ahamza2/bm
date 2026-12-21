@@ -1,17 +1,16 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
+  "versionCode": 5,
+  "versionName": "1.0.4",
   "date": "2026-12-21",
-  "size": "507 KB",
+  "size": "509 KB",
   "changelog": [
-    "Smart voice assistant (nearest AM/PM + Martil default)",
-    "3D wheel time picker (HH:MM:SS) with haptics & snap",
-    "Animated refresh icon with loading chase & checkmark",
+    "Opens Update page first and runs the check inside it",
+    "Update card matches Zinc, Midnight, and Paper themes",
+    "Full Arabic & RTL translation for update card, page & errors",
     "Heads-up update notification with expandable changelog",
-    "Dedicated What's New update page & install fallback",
-    "Cleaner Parameters screen"
+    "3D wheel time picker & animated refresh icon"
   ],
-  "notes": "Smart voice, 3D wheel picker, animated refresh, heads-up update alerts",
-  "tag": "v1.0.3",
+  "notes": "In-page update check, theme sync (Zinc/Midnight/Paper), full Arabic/RTL",
+  "tag": "v1.0.4",
   "asset": "BusMartil.apk"
 }
