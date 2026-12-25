@@ -1,8 +1,8 @@
 {
-    "notes":  "- 42 auth WebView: cleaned User-Agent, warmed BASE_URL before /api/auth/42, added Cloudflare challenge \u0026 HTTP error handling\n- Ticket cancellation: loosened isCancellable(), smart ticket sync onResume, and direct Cancel button on booked cards\n- Bus countdown: live Upcoming opens countdown and live Current ETA updates via tickRunnable\n- Profile avatar: removed foreign Referer on CDN download and auto-initialized WebViewHttp fallback\n- Timer tab: compacted hero, target, and picker card spacing and typography",
+    "notes":  "- 42 auth WebView: clean User-Agent, BASE_URL warm-up, Cloudflare challenge \u0026 HTTP error handling\n- Ticket cancellation: loosened isCancellable(), onResume ticket sync, and direct Cancel button on booked cards\n- Bus countdown: live Upcoming opens countdown and live Current ETA updates via tickRunnable\n- Avatar: removed foreign Referer on CDN download and auto-initialized WebViewHttp fallback\n- Timer tab: compacted hero, target, and picker card spacing and typography",
     "date":  "2026-12-25",
     "asset":  "BusMartil.apk",
-    "tag":  "v1.0.6",
-    "versionCode":  7,
+    "tag":  "v1.0.7",
+    "versionCode":  8,
     "sizeLabel":  "524 KB"
 }
