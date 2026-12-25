@@ -1,8 +1,8 @@
 {
+    "notes":  "- 42 auth WebView: cleaned User-Agent, warmed BASE_URL before /api/auth/42, added Cloudflare challenge \u0026 HTTP error handling\n- Ticket cancellation: loosened isCancellable(), smart ticket sync onResume, and direct Cancel button on booked cards\n- Bus countdown: live Upcoming opens countdown and live Current ETA updates via tickRunnable\n- Profile avatar: removed foreign Referer on CDN download and auto-initialized WebViewHttp fallback\n- Timer tab: compacted hero, target, and picker card spacing and typography",
+    "date":  "2026-12-25",
+    "asset":  "BusMartil.apk",
     "tag":  "v1.0.6",
     "versionCode":  7,
-    "asset":  "BusMartil.apk",
-    "sizeLabel":  "521 KB",
-    "date":  "2026-12-25",
-    "notes":  "- Per-tab departures cache (no GET spam when switching Current/Upcoming; removed 25s polling \u0026 10s onResume auto-fetch)\n- Removed GitHub Releases UI labels from update card/page\n- Alarm-style custom Repeat days (Mo-Su) \u0026 Pause tomorrow moved into Timer tab\n- Locked portrait orientation on MainActivity \u0026 LoginActivity\n- Responsive layout across compact phones, tablets \u0026 split-screen\n- Voice booking defaults to Martil #1 and auto-executes without confirmation/OK dialogs"
+    "sizeLabel":  "524 KB"
 }
