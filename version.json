@@ -1,16 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
-  "date": "2026-12-22",
-  "size": "517 KB",
-  "changelog": [
-    "Pre-flight T-60s DNS/TLS warm-up when app is closed (5h token age alert only)",
-    "Never-wipe le_token during outages; keeps existing token for bookings",
-    "Weekly autopilot toggle + Pause tomorrow (auto-resets next day)",
-    "Compact wrist notification for Redmi Watch 5 Active",
-    "Exact TX/RX millisecond HTTP logs + Share logs button"
-  ],
-  "notes": "v1.0.5: T-60s warm-up, never-wipe token, autopilot + pause tomorrow, TX/RX ms logs",
-  "tag": "v1.0.5",
-  "asset": "BusMartil.apk"
+    "tag":  "v1.0.6",
+    "versionCode":  7,
+    "asset":  "BusMartil.apk",
+    "sizeLabel":  "521 KB",
+    "date":  "2026-12-25",
+    "notes":  "- Per-tab departures cache (no GET spam when switching Current/Upcoming; removed 25s polling \u0026 10s onResume auto-fetch)\n- Removed GitHub Releases UI labels from update card/page\n- Alarm-style custom Repeat days (Mo-Su) \u0026 Pause tomorrow moved into Timer tab\n- Locked portrait orientation on MainActivity \u0026 LoginActivity\n- Responsive layout across compact phones, tablets \u0026 split-screen\n- Voice booking defaults to Martil #1 and auto-executes without confirmation/OK dialogs"
 }
